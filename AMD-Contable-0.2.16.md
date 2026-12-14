@@ -1,0 +1,10 @@
+# AMD Contable 0.2.16
+
+> uso personal en este Mac; no notarizado por Apple.
+
+- **«No presentado» en IVA y ReteFuente.** En un período terminado sin declaración importada puedes marcarlo «No presentado», con una nota opcional. La marca no afirma que hubiera obligación de declarar, no cambia ninguna cifra contable y no reemplaza ni borra una declaración importada. Se puede quitar, y si luego importas la declaración la marca se conserva en el historial del período. Interrumpe la racha de «Información completa hasta» en Inicio, que lo muestra como «No presentado»; no aparece en «Lo que falta».
+- **Corregir la fecha de pago de una cuenta de cobro de un independiente.** En Nómina › Independientes, menú ⋯ de una cuenta ya pagada › «Corregir fecha de pago». Pide la fecha nueva y un motivo obligatorio, muestra antes de guardar qué meses cambian su saldo de «Cuentas por pagar a independientes» y deja la corrección en un historial que no se edita. No cambia el valor, la retención, el gasto ni el PDF de la cuenta de cobro. Si un mes afectado ya se envió a Estados financieros, avisa: lo enviado y los PDF de Estados financieros ya generados no se modifican, y el mes queda «Desactualizado» en Envíos hasta que envíes una versión nueva.
+- **Crear una cuenta PUC desde Cripto › Integración.** Cada rol de «Cuentas PUC de la integración» ofrece «Crear cuenta PUC», con la hoja y las validaciones del catálogo. La cuenta creada queda en el campo, pero se asigna al rol solo cuando pulsas «Guardar» (que aplica las reglas de siempre, incluida la separación de las cuentas globales de Bancos). No se permite crear una subcuenta debajo de una cuenta global de Bancos, de una cuenta con usos en otros módulos ni de una ya asignada a otro rol: la hoja explica el motivo y esos casos se resuelven en Catálogos › PUC.
+- **Cambios en la base de datos.** Dos tablas nuevas por empresa (marcas «No presentado» e historial de fechas de pago). Se crean solas al abrir la empresa con esta versión; no se modifican datos existentes.
+- **OTC · Promedio no cambia** en esta versión.
+- **Validación reducida:** no se realizaron la suite completa de interfaz ni el checklist manual.
