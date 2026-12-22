@@ -1,0 +1,7 @@
+# AMD Contable 0.2.38
+
+> uso personal en este Mac; no notarizado por Apple.
+
+- **Inicio: «Mensaje para el cliente».** Debajo de «Lo que falta» aparece un texto listo para copiar y reenviar al cliente con lo que él debe enviar: extractos bancarios por banco, Nómina, planilla pagada y Reporte UIAF (Cripto: cada mes sin reporte desde el primer mes con reporte hasta el mes anterior al actual). Los meses salen en orden y, si cruzan de año, con el año. Si una empresa tiene dos cuentas del mismo banco, se distinguen con los últimos 4 dígitos. No incluye lo que resuelve la firma (movimientos por clasificar, retiros, cuentas de cobro, envíos desactualizados, ficha).
+- El texto se puede editar. «Recargar» lo vuelve a generar desde los pendientes actuales y descarta lo editado; «Copiar» lo deja en el portapapeles. Lo editado vive solo en memoria, por empresa (se pierde al cerrar la app). Si cambian los pendientes después de editar, no se pisa el texto: aparece el aviso «Hay cambios en los pendientes. Pulsa Recargar.». El título usa la razón social tal como está guardada.
+- **Validación reducida:** solo pruebas dirigidas de este cambio (generación del mensaje en el núcleo, estado del borrador y vista de Inicio) y una prueba de interfaz de Inicio. **Omitido:** las suites completas (núcleo, unitarias e interfaz), el checklist manual, la prueba de actualización de Sparkle 0.2.37→0.2.38, VoiceOver, y la verificación visual de la tarjeta con datos reales.
