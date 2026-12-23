@@ -3,6 +3,15 @@
     <channel>
         <title>AMD Contable</title>
         <item>
+            <title>0.2.39</title>
+            <pubDate>Wed, 23 Dec 2026 11:49:25 -0500</pubDate>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>0.2.39</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/Villamil21/amd-contable-updates/main/AMD-Contable-0.2.39.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/Villamil21/amd-contable-updates/releases/download/v0.2.39/AMD-Contable-0.2.39.zip" length="21440042" type="application/octet-stream" sparkle:edSignature="aARNH1HIz2dEXqcQLkW342ZctE0R5aBB+4GR2fIjf0lRQcFUI+ZKNviSeyuaVq7RU1ar+tkLLPD4C/YFQniLDA=="/>
+        </item>
+        <item>
             <title>0.2.38</title>
             <pubDate>Tue, 22 Dec 2026 00:11:57 -0500</pubDate>
             <sparkle:version>77</sparkle:version>
