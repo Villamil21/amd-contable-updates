@@ -1,0 +1,7 @@
+# AMD Contable 0.2.52
+
+> uso personal en este Mac; no notarizado por Apple.
+
+- **Compras: el tipo de documento se recuerda para todas las empresas.** Al importar un tipo que la app no reconoce, lo que elija (Compra o Devolución de compra) queda guardado para todas las empresas. Antes se guardaba solo en la empresa donde se elegía y las demás volvían a preguntar. «Factura electrónica de mandato» y «Documento equivalente para el cobro de peajes» quedan como Compra desde el inicio.
+- **Catálogos: «Tipos de documento de compra».** En Catálogos › Tributario, esta pantalla nueva permite cambiar un tipo entre Compra y Devolución de compra. El cambio vale para las próximas importaciones de todas las empresas; las facturas ya importadas no cambian. «Factura electrónica de venta» y «Nota crédito» se muestran como fijos.
+- **Validación reducida:** núcleo `ComprasTipoDocumentalCompartidoTests`, `ComprasEtapa02Tests`, `ComprasImportacionManifiestoTests`, `ComprasImportacionEquivalenciaTests`, `MigrationTests`, `IsolationTests`, `CriptoMigracionTests`, `CriptoIntegracionTests` y `CierreServiceTests`; unitarias `CatalogosModelosTests`, `CatalogosRediseno15Tests` y `SinPuntosSuspensivosEnControlesTests`; dos pruebas de interfaz (una de humo y la importación de 13 PDF con la pregunta del tipo de documento). **Omitido:** las suites completas (núcleo, unitarias e interfaz), una prueba de interfaz de la pantalla nueva, el checklist manual, la prueba de actualización de Sparkle 0.2.51→0.2.52 y VoiceOver.
