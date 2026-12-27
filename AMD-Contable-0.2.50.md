@@ -1,0 +1,8 @@
+# AMD Contable 0.2.50
+
+> uso personal en este Mac; no notarizado por Apple.
+
+- **Cierre mensual: valores desde Compras.** En «Plantilla y orígenes», el origen nuevo «Compras (elegir proveedores)» llena una fila con el total de las facturas de compra de uno o varios proveedores, según el mes de emisión y con IVA incluido. Las notas crédito restan. Si hay una factura sin enviar, el valor aparece con un aviso. Si el mes ya se envió en Compras, o está marcado «Sin facturas», y no hay factura del proveedor, la casilla queda en $0; en los demás casos sin factura sigue en rojo. Lo escrito a mano manda sobre el valor automático y se admiten ajustes. El Cierre se actualiza cuando cambian las facturas de Compras.
+- **Cierre mensual: «Agregar ajuste» con la casilla en edición.** El recuadro de ajuste ahora se abre también con clic derecho mientras se edita una casilla, después de guardar lo escrito. Lo mismo aplica a «Editar» y «Eliminar» un ajuste. Si el valor escrito no es válido, la casilla sigue en edición con su error.
+- **Al volver a una versión anterior:** una plantilla de cierre que use el origen de Compras no se puede abrir en la 0.2.49 ni en versiones anteriores.
+- **Validación reducida:** núcleo `CierreComprasProveedorTests`, `CierreServiceTests`, `CierrePlantillaTests` y `CierreColumnaCopiaTests`; unitarias `CierreAccionTrasEditorTests`, `CierreFormatoTests` y `SinPuntosSuspensivosEnControlesTests`; una prueba de interfaz de humo. **Omitido:** las suites completas (núcleo, unitarias e interfaz), pruebas de interfaz del origen de Compras y del recuadro de ajuste, el checklist manual, la prueba de actualización de Sparkle 0.2.49→0.2.50 y VoiceOver.
