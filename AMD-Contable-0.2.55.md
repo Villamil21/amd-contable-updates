@@ -1,0 +1,11 @@
+# AMD Contable 0.2.55
+
+> uso personal en este Mac; no notarizado por Apple.
+
+- **Nómina: planillas de SOI.** «Importar planilla» ahora también lee el «Soporte de pago general» de SOI, además de Aportes en Línea y MiPlanilla. Toma los períodos de pensión y salud, los aportes de cada persona, la mora, los ingresos y los retiros. Si los totales no cuadran, no guarda nada.
+- **Entidades de SOI sin NIT.** SOI no informa el NIT de los fondos, las EPS, la ARL ni la caja: se guardan con su código y nombre, no se crean proveedores y la exógena 2276 las muestra pendientes con «falta el NIT».
+- **SOI: conceptos que todavía no se leen.** Una planilla con fondo de solidaridad, aportes voluntarios, incapacidades, descuentos, saldos a favor o valores de ADRES se rechaza con un aviso.
+- **Cierre mensual: flete de devoluciones con el historial de cartera.** El botón «Devoluciones de flete» importa un historial de cartera de Dropi de varios meses, aparte del mensual. La app busca en él las guías devueltas de las órdenes ya importadas y calcula salidas menos ingresos, de modo que las indemnizaciones restan. Un historial sirve hasta el mes anterior al último que trae.
+- **Para usarlo:** en «Plantilla y orígenes», elija «Flete de devoluciones (historial de cartera)» en la fila correspondiente. Mientras no lo cambie, la fila se calcula como antes.
+- **Importante:** esta versión actualiza la base de cada empresa. Las versiones anteriores no pueden abrir una plantilla de cierre que use el origen nuevo.
+- **Validación reducida:** núcleo `PlanillaSOITests`, `PlanillaTests`, `PlanillaAeLVariantesTests`, `PlanillaMiPlanillaResumenTests`, `EnvioTests`, `CierreDevolucionesCarteraTests`, `CierreServiceTests`, `CierrePlantillaTests`, `CierreColumnaCopiaTests`, `CierreComprasProveedorTests`, las de lectura de Dropi, `MigrationTests`, `CriptoMigracionTests`, `PersistenceTests` y `ProveedorUsosListaTests`; unitarias `CierreFormatoTests`, `CierreAccionTrasEditorTests`, `NominaImportacionTextosTests`, `NominaPlanillasTests` y `SinPuntosSuspensivosEnControlesTests`; dos pruebas de interfaz (una de humo y una de importación de planillas). **Omitido:** las suites completas (núcleo, unitarias e interfaz), una prueba de interfaz de la importación de SOI y del flete de devoluciones, el checklist manual, la prueba de actualización de Sparkle 0.2.54→0.2.55 y VoiceOver.
