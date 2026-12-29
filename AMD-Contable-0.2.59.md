@@ -1,0 +1,13 @@
+# AMD Contable 0.2.59
+
+> uso personal en este Mac; no notarizado por Apple.
+
+- **Cierre mensual con Google Drive.** Si la plantilla tiene filas de Quvi o Vendelo, aparece el botón «Actualizar desde Drive». Se guarda el enlace del libro (compartido como lector) y, al pulsar «Leer», la app trae las ventas, los pedidos, los fletes y el producto de las dos plataformas, y la pauta. Los fletes, el producto y la pauta son la suma de los días. El archivo no se guarda en el equipo y la app solo se conecta al pulsar «Leer».
+- **Cambios antes de aplicar.** La hoja compara lo leído con lo que hay en el cierre y muestra la lista de cambios por mes. Nada se guarda hasta pulsar «Aplicar». Las casillas editadas a mano no cambian y los ajustes se conservan. Si una plataforma no aparece en un mes, se propone $0 y hay que confirmarlo.
+- **Plantilla y orígenes.** Al importar una plantilla con varias plataformas, la app propone el origen de cada fila. También se puede elegir a mano en el menú «Drive».
+- **Historial de cartera.** Los retiros sin asignar se ven en rojo y las sugerencias sin confirmar en naranja; el conteo de arriba los separa.
+- **Ajustes del cierre.** «Llevar a otra casilla» solo aparece con un valor negativo y propone la misma fila en el mes anterior. La vista previa ya no corta los valores.
+- **Bancos.** En la vista «Lista», con el filtro «Por clasificar», un movimiento sale en cuanto se clasifica.
+- **Cuentas PUC.** Al crear una cuenta desde la configuración de un banco, un concepto bancario o un concepto de Nómina, «Guardar» queda activo sin tener que volver a escribir el número.
+- **Importante:** esta versión actualiza la base de cada empresa. Las versiones anteriores no podrán enviar Compras ni abrir un cierre que use datos de Drive.
+- **Validación reducida:** núcleo `CierreDriveTests`, `CierrePlantillaTests`, `CierreServiceTests`, `CierreColumnaCopiaTests`, `CierreComprasProveedorTests`, `CierreDevolucionesCarteraTests`, `MigrationTests`, `CriptoMigracionTests`, `ComprasImportacionManifiestoTests`, `PersistenceTests` y `ProveedorUsosListaTests`; unitarias `CierreAjusteDestinoTests`, `CierreCarteraEstadoTests`, `CierreDriveDescargaTests`, `CierreDriveHojaModeloTests`, `CierreFormatoTests`, `CierreAccionTrasEditorTests`, `ExtractoRendimientoTests`, `GuardarTrasCrearCuentaPUCTests`, `CatalogosModelosTests` y `SinPuntosSuspensivosEnControlesTests`; tres pruebas de interfaz (una de humo y dos de Bancos). **Omitido:** las suites completas (núcleo, unitarias e interfaz), pruebas de interfaz de la hoja de Drive, del historial de cartera, de los ajustes y de «Guardar» tras crear una cuenta, el checklist manual, la prueba de actualización de Sparkle 0.2.58→0.2.59 y VoiceOver.
