@@ -1,0 +1,6 @@
+# AMD Contable 0.2.63
+
+> uso personal en este Mac; no notarizado por Apple.
+
+- **Facturas: razón social del emisor mezclada con otros textos.** En algunos PDF, «Nombre Comercial», «Nit del Emisor», «Régimen Fiscal» y otros rótulos vienen en el mismo renglón que la razón social, y la app guardaba todo ese renglón como nombre del proveedor. Ahora toma solo el nombre, después de comprobar que coincide con el que el PDF repite debajo. Si no coincide, la factura no se importa y se avisa que no se pudo leer la razón social del emisor. Vale para Compras y Ventas. Las facturas ya importadas no cambian.
+- **Validación reducida:** núcleo `FacturaEmisorRotulosTests`, `FacturaLectorTests`, `FacturaLectorFormatosTests`, `DocumentoEquivalenteTests`, `VentasLectorAdquirienteTests`, `ComprasLectorGeometriaTests`, `ComprasGeometriaImportacionTests`, `ComprasImportacionManifiestoTests` y `VentasEtapa04Tests`; unitarias `ComprasImportacionHojaTests`, `ComprasResumenImportacionTests` y `SinPuntosSuspensivosEnControlesTests`; dos pruebas de interfaz (una de humo y la importación de 13 PDF en Compras). **Omitido:** las suites completas (núcleo, unitarias e interfaz), una prueba de interfaz con una factura de este formato, el checklist manual, la prueba de actualización de Sparkle 0.2.62→0.2.63 y VoiceOver.
